@@ -1,0 +1,117 @@
+
+[
+  {
+    "question": "How many annual paid leave days do employees receive?",
+    "expected_answer": "Eligible full-time employees receive 18 days of annual paid leave per calendar year.",
+    "required_keywords": [
+      "18 days",
+      "annual paid leave"
+    ],
+    "required_points": [
+      "Eligible full-time employees receive 18 days of annual paid leave",
+      "Annual leave is provided per calendar year"
+    ]
+  },
+  {
+    "question": "What are the password security rules?",
+    "expected_answer": "Employees should use a unique, strong password for each company account, never share passwords, and enable multi-factor authentication wherever available.",
+    "required_keywords": [
+      "unique",
+      "strong password",
+      "never share",
+      "multi-factor authentication"
+    ],
+    "required_points": [
+      "Use unique strong passwords",
+      "Never share passwords",
+      "Enable multi-factor authentication"
+    ]
+  },
+  {
+    "question": "What should employees do when they receive a suspicious phishing email?",
+    "expected_answer": "Check the sender's address and context, do not open suspicious links or attachments, and report suspected phishing emails through the company process or IT Service Desk.",
+    "required_keywords": [
+      "sender",
+      "report"
+    ],
+    "required_points": [
+      "Check the sender's address and context",
+      "Do not open suspicious links or attachments",
+      "Report suspected phishing emails"
+    ]
+  },
+  {
+    "question": "Who is the CEO of the company?",
+    "expected_answer": "I could not find this information in the uploaded documents.",
+    "required_keywords": [
+      "could not find"
+    ],
+    "required_points": []
+  },
+  {
+    "question": "What should employees do if they lose their company device?",
+    "expected_answer": "Employees should immediately notify their manager and IT Service Desk. IT will assess the situation and advise on the next steps.",
+    "required_keywords": [
+      "manager",
+      "IT Service Desk"
+    ],
+    "required_points": [
+      "Notify the manager immediately",
+      "Notify the IT Service Desk immediately",
+      "IT assesses the situation and advises on next steps"
+    ]
+  },
+  {
+    "question": "Can employees install any software on company devices?",
+    "expected_answer": "Employees should install only software approved by the IT Department.",
+    "required_keywords": [
+      "approved",
+      "IT Department"
+    ],
+    "required_points": [
+      "Only IT-approved software should be installed"
+    ]
+  },
+  {
+    "question": "Where should employees store company files?",
+    "expected_answer": "Employees should store company files only in company-approved storage locations.",
+    "required_keywords": [
+      "company-approved",
+      "storage"
+    ],
+    "required_points": [
+      "Use company-approved storage locations"
+    ]
+  },
+  {
+    "question": "What information should employees include when raising an IT support ticket?",
+    "expected_answer": "Employees should include the issue description, affected device or application, error message, and time of the issue. They should never include their password.",
+    "required_keywords": [
+      "issue description",
+      "password"
+    ],
+    "required_points": [
+      "Include an issue description",
+      "Mention the affected device or application",
+      "Include the error message",
+      "Mention when the issue occurred",
+      "Never include passwords"
+    ]
+  },
+  {
+    "question": "What is Generative AI?",
+    "expected_answer": "I could not find this information in the uploaded documents.",
+    "required_keywords": [
+      "could not find"
+    ],
+    "required_points": []
+  },
+  {
+    "question": "What is a Large Language Model (LLM)?",
+    "expected_answer": "I could not find this information in the uploaded documents.",
+    "required_keywords": [
+      "could not find"
+    ],
+    "required_points": []
+  }
+]
